@@ -1,0 +1,583 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aneet Kaur's Applied Algorithm Analysis learning and technical portfolio.">
+<title>Applied Algorithm Analysis | Aneet Kaur</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f9fc;
+    color: #243247;
+    line-height: 1.7;
+}
+
+nav {
+    background: #14243b;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.brand {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+header {
+    background: linear-gradient(135deg, #14243b, #35516e);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+header h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+header p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #e1eaf4;
+}
+
+.tag {
+    display: inline-block;
+    padding: 7px 18px;
+    border: 1px solid #9eafc4;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.button {
+    display: inline-block;
+    background: #243b55;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 5px 5px 5px 0;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #486887;
+}
+
+.hero-button {
+    background: white;
+    color: #243b55;
+    margin-top: 20px;
+}
+
+.hero-button:hover {
+    background: #e1eaf4;
+}
+
+section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #596b80;
+    margin-bottom: 35px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.stat {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #172b4210;
+}
+
+.stat strong {
+    display: block;
+    font-size: 32px;
+    color: #243b55;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #172b4210;
+    transition: transform 0.25s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.card ul {
+    padding-left: 20px;
+    flex-grow: 1;
+}
+
+.pink {
+    background: #f9e8ee;
+}
+
+.mint {
+    background: #e3f2eb;
+}
+
+.lavender {
+    background: #ece8f8;
+}
+
+.blue {
+    background: #e1ecf8;
+}
+
+.module {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.links {
+    margin-top: 15px;
+}
+
+.secondary {
+    background: transparent;
+    color: #243b55;
+    border: 1px solid #243b55;
+}
+
+.secondary:hover {
+    background: #ffffff;
+}
+
+.about {
+    background: white;
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 4px 18px #172b4210;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.skill {
+    background: #e7edf5;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+footer {
+    background: #14243b;
+    color: #e1eaf4;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer a {
+    color: white;
+}
+
+a:focus-visible {
+    outline: 3px solid #b06a31;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto;
+        transition: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="brand">ANEET KAUR</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="https://github.com/aneet11kaur-lgtm">GitHub</a>
+    </div>
+</nav>
+
+<header id="home">
+    <span class="tag">ACADEMIC & TECHNICAL PORTFOLIO</span>
+
+    <h1>Applied Algorithm Analysis</h1>
+
+    <p>
+        Exploring computational complexity, algorithm design,
+        mathematical reasoning, problem-solving and efficient
+        computing through interactive learning resources.
+    </p>
+
+    <h2>Aneet Kaur</h2>
+
+    <p>
+        Master of Science in Applied Computing<br>
+        British Columbia Institute of Technology (BCIT)
+    </p>
+
+    <a class="button hero-button" href="#projects">
+        Explore My Projects
+    </a>
+
+    <a class="button hero-button"
+       href="https://github.com/aneet11kaur-lgtm">
+        View GitHub Profile
+    </a>
+</header>
+
+<section>
+    <div class="stats">
+        <div class="stat">
+            <strong>03</strong>
+            Interactive Learning Modules
+        </div>
+
+        <div class="stat">
+            <strong>01</strong>
+            Collaborative Research Project
+        </div>
+
+        <div class="stat">
+            <strong>9060</strong>
+            Applied Algorithm Analysis
+        </div>
+
+        <div class="stat">
+            <strong>MSc</strong>
+            Applied Computing
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+
+    <h2 class="section-title">Explore My Projects</h2>
+
+    <p class="subtitle">
+        Connecting theoretical computer science with
+        practical problem-solving and research.
+    </p>
+
+    <div class="projects">
+
+        <article class="card pink">
+
+            <span class="module">MODULE 01</span>
+
+            <h3>Big-O Notation</h3>
+
+            <p>
+                Understanding algorithm efficiency and
+                asymptotic computational complexity.
+            </p>
+
+            <ul>
+                <li>Big-O, Big-Omega and Big-Theta</li>
+                <li>Time and space complexity</li>
+                <li>Mathematical proofs</li>
+                <li>Fibonacci algorithms</li>
+                <li>Step-by-step solutions</li>
+            </ul>
+
+            <div class="links">
+                <a class="button"
+                   href="https://aneet11kaur-lgtm.github.io/comp9060-big-o-notation/">
+                    Open Website
+                </a>
+
+                <a class="button secondary"
+                   href="https://github.com/aneet11kaur-lgtm/comp9060-big-o-notation">
+                    Source Code
+                </a>
+            </div>
+
+        </article>
+
+        <article class="card mint">
+
+            <span class="module">MODULE 02</span>
+
+            <h3>Graph Algorithms</h3>
+
+            <p>
+                Exploring graph structures, traversal
+                techniques and efficient graph-based solutions.
+            </p>
+
+            <ul>
+                <li>Graph representations</li>
+                <li>Breadth-First Search</li>
+                <li>Depth-First Search</li>
+                <li>Shortest-path algorithms</li>
+                <li>Graph-based problem solving</li>
+            </ul>
+
+            <div class="links">
+                <a class="button"
+                   href="https://aneet11kaur-lgtm.github.io/comp9060-graph-algorithms/">
+                    Open Website
+                </a>
+
+                <a class="button secondary"
+                   href="https://github.com/aneet11kaur-lgtm/comp9060-graph-algorithms">
+                    Source Code
+                </a>
+            </div>
+
+        </article>
+
+        <article class="card lavender">
+
+            <span class="module">MODULE 03</span>
+
+            <h3>Algorithm Problem Solving</h3>
+
+            <p>
+                Developing analytical thinking through
+                structured algorithmic problem solving.
+            </p>
+
+            <ul>
+                <li>Algorithm design techniques</li>
+                <li>Mathematical reasoning</li>
+                <li>Complexity analysis</li>
+                <li>Practice problems</li>
+                <li>Detailed solution explanations</li>
+            </ul>
+
+            <div class="links">
+                <a class="button"
+                   href="https://aneet11kaur-lgtm.github.io/comp9060-algorithm-problem-solving/">
+                    Open Website
+                </a>
+
+                <a class="button secondary"
+                   href="https://github.com/aneet11kaur-lgtm/comp9060-algorithm-problem-solving">
+                    Source Code
+                </a>
+            </div>
+
+        </article>
+
+        <article class="card blue">
+
+            <span class="module">COLLABORATIVE RESEARCH</span>
+
+            <h3>Flash Attention</h3>
+
+            <p>
+                A collaborative project exploring efficient
+                attention mechanisms, numerical validation
+                and computational performance.
+            </p>
+
+            <ul>
+                <li>Reference attention implementation</li>
+                <li>Numerical accuracy validation</li>
+                <li>Performance benchmarking</li>
+                <li>Statistical analysis</li>
+                <li>Automated testing</li>
+            </ul>
+
+            <div class="links">
+                <a class="button"
+                   href="https://github.com/deepinsightai/flash-attention">
+                    Explore Research Project
+                </a>
+
+                <a class="button secondary"
+                   href="https://github.com/deepinsightai/flash-attention/pull/4">
+                    My Contribution
+                </a>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+
+        <h3>Aneet Kaur | Graduate Student</h3>
+
+        <p>
+            I am pursuing a Master of Science in Applied
+            Computing at the British Columbia Institute
+            of Technology, with an academic background
+            in Electronics and Communication Engineering.
+        </p>
+
+        <p>
+            My interests include Artificial Intelligence,
+            Machine Learning, Data Science, Generative AI,
+            algorithm design and computational research.
+        </p>
+
+        <p>
+            This portfolio documents my learning journey
+            in Applied Algorithm Analysis, demonstrating
+            my understanding of computational complexity,
+            mathematical reasoning and algorithmic
+            problem-solving techniques.
+        </p>
+
+        <p>
+            I aim to connect theoretical knowledge with
+            practical implementations and research-driven
+            approaches to solving computational problems.
+        </p>
+
+        <a class="button"
+           href="https://github.com/aneet11kaur-lgtm">
+            Connect on GitHub
+        </a>
+
+    </div>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="section-title">Technical Skills & Interests</h2>
+
+    <p class="subtitle">
+        Areas of academic study and technical development.
+    </p>
+
+    <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">Java</span>
+        <span class="skill">SQL</span>
+        <span class="skill">HTML & CSS</span>
+        <span class="skill">NumPy</span>
+        <span class="skill">Pandas</span>
+        <span class="skill">Algorithm Design</span>
+        <span class="skill">Data Structures</span>
+        <span class="skill">Complexity Analysis</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">Deep Learning</span>
+        <span class="skill">Generative AI</span>
+        <span class="skill">Git & GitHub</span>
+        <span class="skill">Technical Research</span>
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">Future Learning Modules</h2>
+
+    <p class="subtitle">
+        This portfolio will continue to grow as I explore
+        additional algorithmic concepts.
+    </p>
+
+    <div class="skills">
+        <span class="skill">Dynamic Programming</span>
+        <span class="skill">Greedy Algorithms</span>
+        <span class="skill">Fast Fourier Transform</span>
+        <span class="skill">Divide and Conquer</span>
+        <span class="skill">Advanced Graph Algorithms</span>
+        <span class="skill">Optimization Techniques</span>
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>Aneet Kaur</h3>
+
+    <p>
+        MSc Applied Computing | BCIT<br>
+        Applied Algorithm Analysis Learning Portfolio
+    </p>
+
+    <p>
+        <a href="https://github.com/aneet11kaur-lgtm">
+            GitHub Profile
+        </a>
+    </p>
+
+    <p>
+        Independent academic learning portfolio.
+        Not an official BCIT website.
+        Course materials remain subject to their
+        respective owners' permissions.
+    </p>
+
+    <p>&copy; 2026 Aneet Kaur</p>
+
+</footer>
+
+</body>
+</html>
